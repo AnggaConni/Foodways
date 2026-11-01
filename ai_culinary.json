@@ -719,6 +719,61 @@
     "scraped_at": "2026-07-03T01:55:42.855948Z"
   },
   {
+    "source_id": "ich-198b4a7e",
+    "element_name": "Ethiopian Coffee Ceremony (Buna Tetu)",
+    "category": "Social Practices & Rituals | Culinary Traditions",
+    "country": "Ethiopia",
+    "provinces": [
+      "Addis Ababa",
+      "Tigray"
+    ],
+    "lat": 9.0358119,
+    "lng": 38.7524315,
+    "thumbnail_url": "https://api.microlink.io/?url=https%3A//opaqa.coffee/blogs/news/ethiopian-coffee-ceremony-rituals-culture-meaning&screenshot=true&meta=false&embed=screenshot.url",
+    "description": "## Description\nThe Ethiopian Coffee Ceremony, locally known as 'Buna Tetu' (drinking coffee), is a traditional social ritual deeply embedded in Ethiopian culture and practiced daily in homes and diaspora communities. It involves the meticulous process of roasting, grinding, and brewing green coffee beans, typically led by a woman, and served in three rounds to guests. This elaborate ritual emphasizes hospitality, community, and mindful preparation, often lasting for an hour or more.\n\n## Cultural Significance\nThe ceremony is far more than just preparing and drinking coffee; it is a profound cultural anchor that fosters community bonds, hospitality, and social cohesion. It serves as a space for dialogue, storytelling, and conflict resolution, strengthening relationships among family, friends, and neighbors. In diaspora communities, it acts as a vital bridge to heritage, preserving cultural identity and enriching multicultural environments. The ceremony is also recognized for its neuropsychological benefits, grounding emotions, reducing stress, and promoting mental well-being through its deliberate rhythms and sensory engagement. It is considered a therapeutic practice, creating safe psychological spaces for sharing and healing, particularly for survivors of trauma.\n\n## Tools, Materials & Ingredients\nFresh green coffee beans\n• Frying pan (menkeskesha) with a thick base (avoid non-stick)\n• Charcoal stove or open flame\n• Mortar and pestle (mukecha and zenezena) or coffee grinder\n• Jebena (traditional clay coffee pot with a long neck and spout)\n• Sini (small, handleless cups)\n• Rekebot (serving tray or low wooden stand)\n• Incense (frankincense or myrrh)\n• Hot coals for incense\n• Fresh grass or flowers for decoration\n• Water\n• Sugar, salt, herbs (e.g., tenadam/Ethiopian rue), or butter (optional, to taste)\n• Snacks (e.g., popcorn, roasted barley/kolo, traditional bread/himbasha)\n\n## Step-by-Step Process\n1. **Preparation of the Space:** The host, traditionally a woman, prepares a welcoming area by spreading fresh grass or flowers on the floor and arranging the sini cups on a rekebot. Incense, typically frankincense or myrrh, is lit over hot coals to fill the air with a calming aroma and purify the space.\n• 2. **Washing and Roasting the Coffee Beans:** Green coffee beans are thoroughly washed to remove impurities. They are then roasted in a flat pan (menkeskesha) over a charcoal stove or open flame, with the host continuously stirring and shaking the beans for an even roast. As the beans turn dark brown and become aromatic, the pan is often passed around for guests to inhale the fragrant smoke.\n• 3. **Grinding the Coffee Beans:** Once roasted, the beans are pounded into a fine powder using a traditional wooden mortar and pestle (mukecha and zenezena). In modern settings or for convenience, a coffee grinder may be used.\n• 4. **Brewing in the Jebena:** The ground coffee is placed into the jebena, a traditional clay pot, which is then filled with water and placed on the hot coals to boil. The coffee simmers for a few minutes to allow the flavors to develop and the grounds to settle.\n• 5. **Pouring and Serving:** The host pours the brewed coffee from the jebena into the small sini cups from a height, in a single, steady stream, ensuring the grounds remain at the bottom of the pot. Guests are offered sugar, and sometimes salt, herbs, or butter, to add to their coffee, often accompanied by snacks like popcorn or traditional bread.\n• 6. **Completing the Three Rounds:** The ceremony traditionally involves three rounds of coffee, each brewed from the same grounds by adding more water to the jebena. The first round is called 'abol' (strongest), the second 'tona' (lighter), and the third 'baraka' (lightest, meaning 'blessing'). Guests are expected to stay for all three rounds, as leaving early can be considered impolite.\n\n## Process Type\nRitualistic Preparation and Serving\n\n## AI Tags\nhospitality\n• community building\n• ritual\n• coffee culture\n• diaspora\n• social cohesion\n• mental health\n• healing\n• conflict resolution\n\n## Shared Heritage Detection\nis_shared: True\nconfidence_score: 1.0\nrelated_elements: {'country': 'Eritrea', 'element_name': 'Eritrean Coffee Ceremony', 'relationship_reason': 'Shares close cultural roots and similar practices within Habesha culture, with variations in names for the coffee rounds.'}\n• {'country': 'Sudan', 'element_name': 'Sudanese Coffee Ceremony (parts of)', 'relationship_reason': 'The coffee ceremony is an integral part of social and cultural life in parts of Sudan.'}\n\n## Categories\nSocial Practices & Rituals\n• Culinary Traditions\n\n## Location\ncountry: Ethiopia\nprovinces: Addis Ababa\n• Tigray\nlat: 9.0358119\nlng: 38.7524315\n\n## Completion Status\nCOMPLETE",
+    "cultural_significance": "The ceremony is far more than just preparing and drinking coffee; it is a profound cultural anchor that fosters community bonds, hospitality, and social cohesion. It serves as a space for dialogue, storytelling, and conflict resolution, strengthening relationships among family, friends, and neighbors. In diaspora communities, it acts as a vital bridge to heritage, preserving cultural identity and enriching multicultural environments. The ceremony is also recognized for its neuropsychological benefits, grounding emotions, reducing stress, and promoting mental well-being through its deliberate rhythms and sensory engagement. It is considered a therapeutic practice, creating safe psychological spaces for sharing and healing, particularly for survivors of trauma.",
+    "tags": [
+      "hospitality",
+      "community building",
+      "ritual",
+      "coffee culture",
+      "diaspora",
+      "social cohesion",
+      "mental health",
+      "healing",
+      "conflict resolution"
+    ],
+    "completion_status": "COMPLETE",
+    "shared_heritage": {
+      "is_shared": true,
+      "confidence_score": 1.0,
+      "related_elements": [
+        {
+          "country": "Eritrea",
+          "element_name": "Eritrean Coffee Ceremony",
+          "relationship_reason": "Shares close cultural roots and similar practices within Habesha culture, with variations in names for the coffee rounds."
+        },
+        {
+          "country": "Sudan",
+          "element_name": "Sudanese Coffee Ceremony (parts of)",
+          "relationship_reason": "The coffee ceremony is an integral part of social and cultural life in parts of Sudan."
+        }
+      ]
+    },
+    "source_urls": [
+      "https://opaqa.coffee/blogs/news/ethiopian-coffee-ceremony-rituals-culture-meaning",
+      "https://awibethiopia.org/ethiopian-coffee-ceremony-a-neuropsychological-practice/",
+      "https://furtherafrica.com/2025/03/07/the-ethiopian-coffee-ceremony-a-rich-cultural-tradition-beyond-the-brew/",
+      "https://www.ethiopiaid.org.uk/how-to-host-an-ethiopian-coffee-ceremony",
+      "https://shebacoffee.com/blogs/news/the-heartbeat-of-ethiopia-the-cultural-significance-of-coffee",
+      "https://freshcup.com/ethiopian-coffee-ceremony-unesco-heritage-list/",
+      "https://specialtycoffee.shop/blogs/guides/ethiopian-coffee-ceremony",
+      "https://www.dallmayr.com/en/academy/magazine/ethiopian-coffee-ceremony/",
+      "https://www.bunnacafe.com/the-coffee-ceremony"
+    ],
+    "scraped_at": "2026-11-01T03:02:33.371139Z"
+  },
+  {
     "source_id": "ich-a5f5da51",
     "element_name": "Injera Making",
     "category": "Culinary Traditions",
