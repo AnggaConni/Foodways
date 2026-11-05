@@ -296,6 +296,54 @@
     "scraped_at": "2026-04-09T01:15:43.093506Z"
   },
   {
+    "source_id": "ich-cea2ae3c",
+    "element_name": "Fish and Brewis",
+    "category": "Culinary Traditions | Social Practices & Rituals",
+    "country": "Canada",
+    "provinces": [
+      "Newfoundland and Labrador"
+    ],
+    "lat": 53.8217327,
+    "lng": -61.2295532,
+    "thumbnail_url": "https://www.rockrecipes.com/wp-content/uploads/2020/08/Fish-and-Brewis-Newfoundland-Recipe-image-with-title.jpg",
+    "description": "## Description\nFish and Brewis (pronounced 'brews') is a traditional Newfoundland meal primarily composed of salt cod and hard bread (also known as hard tack or brewis). It is often accompanied by boiled potatoes and topped with 'scrunchions,' which are small pieces of salted pork fat fried until crisp, along with the rendered fat. The dish is a hearty and simple meal, reflecting the historical reliance on preserved ingredients in the region.\n\n## Cultural Significance\nDeeply rooted in the history of Newfoundland and Labrador, Fish and Brewis emerged from the necessity of sustenance during long fishing voyages and harsh winters, when fresh provisions were scarce. The use of salt cod and hard bread, both non-perishable ingredients, highlights the ingenuity and resilience of the early inhabitants and fishermen. It has evolved from a practical survival food to a cherished cultural symbol, representing Newfoundland identity and heritage. The dish is a staple at family gatherings, community events, and cultural celebrations, and its preparation and consumption foster a sense of continuity and connection to the region's maritime past.\n\n## Tools, Materials & Ingredients\n1 lb (approx. 450g) boneless salt cod fish\n• 4-6 cakes (approx. 200-300g) Purity Hard Bread (hard tack)\n• 3-4 medium potatoes, peeled and diced (optional, but common)\n• 1 cup (approx. 240g) salt fat pork, diced (for scrunchions)\n• 2 medium onions, chopped (for scrunchions and sometimes mixed in)\n• Water for soaking and boiling\n• Pepper to taste\n• Butter (optional, for drawn butter variation)\n• Flour (optional, for drawn butter variation)\n• Large saucepans/pots\n• Frying pan\n\n## Step-by-Step Process\n**Preparation (Overnight):**\n• 1. Soak the salt cod fish in a bowl of cold water overnight, changing the water several times to reduce saltiness.\n• 2. In a separate bowl, soak the hard bread in cold water overnight until softened.\n• **Cooking (Next Day):**\n• 3. Drain the water from both the soaked salt cod and hard bread.\n• 4. **Cook the Cod:** Place the desalted cod in a saucepan with fresh water, bring to a boil, and simmer gently until tender and flaky (about 15-20 minutes). Drain and flake the fish, removing any remaining bones.\n• 5. **Cook the Hard Bread:** Place the soaked hard bread in a saucepan with fresh water, bring to a boil, and cook until tender (about 10-15 minutes). Drain well.\n• 6. **Cook the Potatoes (if using):** In another saucepan, boil the peeled and diced potatoes until fork-tender. Drain.\n• 7. **Prepare Scrunchions:** In a frying pan, fry the diced salt fat pork over medium heat until golden brown and crisp. These crispy bits are called 'scrunchions'. Remove the scrunchions and set aside, keeping the rendered fat in the pan.\n• 8. **Sauté Onions:** Add the chopped onions to the rendered pork fat in the frying pan and cook until golden brown and softened.\n• **Assembly:**\n• 9. In a large bowl or directly on plates, combine the cooked flaked cod, drained hard bread, and boiled potatoes (if using). Gently mix.\n• 10. Pour the hot rendered pork fat and sautéed onions over the mixture. Top with the crispy scrunchions.\n• 11. Season with freshly ground black pepper to taste. Some variations also add a dash of molasses or serve with drawn butter (melted butter thickened with flour and onions) instead of scrunchions.\n\n## Process Type\nRecipe\n\n## AI Tags\nTraditional food\n• Newfoundland cuisine\n• Salt cod\n• Hard bread\n• Maritime heritage\n• Food preservation\n• Community identity\n• Canadian culinary heritage\n\n## Shared Heritage Detection\nis_shared: True\nconfidence_score: 0.8\nrelated_elements: {'country': 'Canada', 'element_name': 'Salt cod and pork scraps', 'relationship_reason': 'A similar traditional dish found in Nova Scotia, also utilizing salt cod and pork.'}\n\n## Categories\nCulinary Traditions\n• Social Practices & Rituals\n\n## Location\ncountry: Canada\nprovinces: Newfoundland and Labrador\nlat: 53.8217327\nlng: -61.2295532\n\n## Completion Status\nCOMPLETE",
+    "cultural_significance": "Deeply rooted in the history of Newfoundland and Labrador, Fish and Brewis emerged from the necessity of sustenance during long fishing voyages and harsh winters, when fresh provisions were scarce. The use of salt cod and hard bread, both non-perishable ingredients, highlights the ingenuity and resilience of the early inhabitants and fishermen. It has evolved from a practical survival food to a cherished cultural symbol, representing Newfoundland identity and heritage. The dish is a staple at family gatherings, community events, and cultural celebrations, and its preparation and consumption foster a sense of continuity and connection to the region's maritime past.",
+    "tags": [
+      "Traditional food",
+      "Newfoundland cuisine",
+      "Salt cod",
+      "Hard bread",
+      "Maritime heritage",
+      "Food preservation",
+      "Community identity",
+      "Canadian culinary heritage"
+    ],
+    "completion_status": "COMPLETE",
+    "shared_heritage": {
+      "is_shared": true,
+      "confidence_score": 0.8,
+      "related_elements": [
+        {
+          "country": "Canada",
+          "element_name": "Salt cod and pork scraps",
+          "relationship_reason": "A similar traditional dish found in Nova Scotia, also utilizing salt cod and pork."
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.bonitaskitchen.com/fish-and-brewis/",
+      "https://heritagenl.ca/labrador-fish-brewis/",
+      "https://rockrecipes.com/fish-and-brewis/",
+      "https://liveruralnl.com/2012/01/26/a-feed-of-fish-n-brewis/",
+      "https://delishglobe.com/canadian-fish-and-brewis/",
+      "https://www.thecanadianencyclopedia.ca/en/article/fish-and-brewis",
+      "https://www.britannica.com/topic/fish-and-brewis",
+      "https://en.wikipedia.org/wiki/Fish_and_brewis",
+      "https://www.newfoundlandlabrador.com/plan-and-book/food-and-drink/fish-and-brewis"
+    ],
+    "scraped_at": "2026-11-05T04:06:03.095364Z"
+  },
+  {
     "source_id": "ich-c6d2b27e",
     "element_name": "Pancutra (Pantrucas)",
     "category": "Culinary Traditions",
