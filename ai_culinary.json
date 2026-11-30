@@ -1431,6 +1431,54 @@
     "scraped_at": "2026-10-08T14:43:54.601844Z"
   },
   {
+    "source_id": "ich-4bb465e2",
+    "element_name": "The Legend of Lake Toba",
+    "category": "Culinary Traditions",
+    "country": "Indonesia",
+    "provinces": [
+      "North Sumatra"
+    ],
+    "lat": -2.4833826,
+    "lng": 117.8902853,
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Legenda_Danau_Toba.png/500px-Legenda_Danau_Toba.png",
+    "description": "## Description\nThe Legend of Lake Toba is a famous Indonesian folktale from North Sumatra that explains the origin of Lake Toba and Samosir Island. It tells the story of a poor farmer named Toba who catches a magical fish that transforms into a beautiful woman. They marry under the condition that Toba never reveals her true identity. They have a son, but Toba eventually breaks his promise in a fit of anger, leading to a catastrophic flood that forms the vast lake and the island in its center.\n\n## Cultural Significance\nThis legend is a cornerstone for the Batak community, symbolizing themes of loyalty, betrayal, and supernatural intervention. It emphasizes the importance of keeping promises and highlights the dire consequences of breaking them, reflecting cultural values of integrity and accountability. The narrative also underscores the spiritual and moral interconnectedness of human emotions with nature, suggesting that human transgressions can lead to natural calamities. For the indigenous Batak people, Lake Toba is considered the source and soul of their life and land.\n\n## Step-by-Step Process\nA poor farmer named Toba lives in North Sumatra, sustaining himself through farming and fishing.\n• While fishing, Toba catches a magical fish that transforms into a beautiful woman, sometimes named Siti.\n• They fall in love and marry, with the woman imposing a strict condition: Toba must never reveal her origin as a fish.\n• They have a son, often named Simalang or Samosir.\n• In a moment of anger or frustration, Toba breaks his sacred promise by calling his son a 'fish child' or 'son of a fish.'\n• Heartbroken by the betrayal, the woman returns to her original form or disappears into the water.\n• A catastrophic flood ensues, engulfing the land and forming the vast body of water known as Lake Toba.\n• The son, Simalang/Samosir, is often associated with the island that emerges in the middle of the newly formed lake.\n\n## Process Type\nnarrative_sequence\n\n## AI Tags\nFolklore\n• Origin Story\n• Batak Culture\n• North Sumatra\n• Oral Tradition\n• Moral Tale\n• Environmental Ethics\n• Disaster Myth\n\n## Shared Heritage Detection\nis_shared: False\nconfidence_score: 0.95\nrelated_elements: {'country': '...', 'element_name': '...', 'relationship_reason': '...'}\n\n## Categories\nCulinary Traditions\n\n## Location\ncountry: Indonesia\nprovinces: North Sumatra\nlat: -2.4833826\nlng: 117.8902853\n\n## Completion Status\nCOMPLETE",
+    "cultural_significance": "This legend is a cornerstone for the Batak community, symbolizing themes of loyalty, betrayal, and supernatural intervention. It emphasizes the importance of keeping promises and highlights the dire consequences of breaking them, reflecting cultural values of integrity and accountability. The narrative also underscores the spiritual and moral interconnectedness of human emotions with nature, suggesting that human transgressions can lead to natural calamities. For the indigenous Batak people, Lake Toba is considered the source and soul of their life and land.",
+    "tags": [
+      "Folklore",
+      "Origin Story",
+      "Batak Culture",
+      "North Sumatra",
+      "Oral Tradition",
+      "Moral Tale",
+      "Environmental Ethics",
+      "Disaster Myth"
+    ],
+    "completion_status": "COMPLETE",
+    "shared_heritage": {
+      "is_shared": false,
+      "confidence_score": 0.95,
+      "related_elements": [
+        {
+          "country": "...",
+          "element_name": "...",
+          "relationship_reason": "..."
+        }
+      ]
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lake_Toba",
+      "https://earthstoriez.com/2019/01/26/indonesia-on-legend-and-folklore-of-lake-toba/",
+      "https://folkloreforkids.com/the-legend-of-lake-toba/",
+      "https://www.traveloka.com/en-id/explore/destination/history-of-lake-toba-acc/249960",
+      "https://medium.com/@delarosaeloise/the-story-of-lake-toba-is-a-famous-indonesian-folktale-from-north-sumatra-265d956a62c6",
+      "https://www.indoindians.com/stories-and-myths-from-lake-toba-sumatra/",
+      "https://daerahkita.com/the-legend-of-lake_toba-folklore-from-north-sumatra/",
+      "https://easystoriesinenglish.com/lake/",
+      "https://www.iucn.org/news/commission-environmental-economic-and-social-policy/202311/lake-toba-and-batak-legacy-harmonising-indigenous-wisdom-conservation"
+    ],
+    "scraped_at": "2026-09-07T01:47:24.575443Z"
+  },
+  {
     "source_id": "ich-b09e3ce8",
     "element_name": "Wedang Uwuh",
     "category": "Culinary Traditions",
