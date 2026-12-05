@@ -3452,6 +3452,46 @@
     "scraped_at": "2026-10-26T02:12:01.524810Z"
   },
   {
+    "source_id": "ich-f5315716",
+    "element_name": "Kithul Madeema / Kithul Kapeema (Tapping Kithul Palm Sap)",
+    "category": "Culinary Traditions",
+    "country": "Sri Lanka",
+    "provinces": [],
+    "lat": 7.5554942,
+    "lng": 80.7137847,
+    "thumbnail_url": "https://api.microlink.io/?url=https%3A//ich.unesco.org/en/RL/kithul-madeema-kithul-kapeema-an-ancient-indigenous-technology-for-tapping-kithul-in-sri-lanka-02318&screenshot=true&meta=false&embed=screenshot.url",
+    "description": "## Description\nKithul Madeema, also known as Kithul Kapeema, is an ancient indigenous technology and traditional practice in Sri Lanka that involves extracting sap from the Kithul palm (Caryota urens tree). This sap is then processed to produce Kithul treacle (pani) and jaggery (hakuru). The practice is deeply embedded in the rural communities of Sri Lanka.\n\n## Cultural Significance\nThis practice is a vital part of Sri Lankan rural life, embodying traditional knowledge and skills passed down through generations. The resulting Kithul treacle and jaggery are integral to traditional Sri Lankan cuisine and are also used in indigenous medicine. The tradition faces significant threats from modernization, deforestation, and a decline in the number of skilled practitioners, highlighting the urgent need for its safeguarding.\n\n## Tools, Materials & Ingredients\nKithul palm (Caryota urens tree)\n• Ladder\n• Vines\n• Sacred cutting knife\n• Collection pot/container\n• Heat source (for boiling sap)\n\n## Step-by-Step Process\nIdentify a mature Kithul palm tree suitable for sap extraction.\n• Climb the Kithul tree using a specially constructed ladder.\n• Carefully tie the flower stalk of the Kithul palm with vines to prepare it for tapping.\n• Make precise cuts on the flower stalk using a sacred cutting knife, a crucial step that requires considerable skill and care.\n• Position a collection pot or container to gather the sap that drips from the cut flower stalk.\n• Collect the sap regularly, typically twice a day, to prevent fermentation.\n• Process the collected sap by boiling it down over a heat source until it thickens into Kithul treacle (pani).\n• For jaggery (hakuru), continue to boil and stir the treacle until it crystallizes and can be molded into solid blocks.\n\n## Process Type\nSap extraction and processing for treacle and jaggery\n\n## AI Tags\nKithul palm\n• sap tapping\n• traditional sweetener\n• Sri Lankan heritage\n• rural practice\n• indigenous technology\n• Kithul treacle\n• Kithul jaggery\n\n## Shared Heritage Detection\nis_shared: True\nconfidence_score: 0.8\nrelated_elements: {'country': 'Various Asian countries (e.g., India, Indonesia, Thailand)', 'element_name': 'Palm sugar production', 'relationship_reason': 'The general practice of tapping various types of palm trees (such as coconut, date, or Palmyra palms) for sap to produce sweeteners like treacle and jaggery is a widespread traditional practice across many countries in South and Southeast Asia. While the specific Kithul palm and its associated cultural practices are unique to Sri Lanka, the underlying concept of palm sap harvesting for sweeteners is a shared heritage.'}\n\n## Categories\nCulinary Traditions\n\n## Location\ncountry: Sri Lanka\nlat: 7.5554942\nlng: 80.7137847\n\n## Completion Status\nCOMPLETE",
+    "cultural_significance": "This practice is a vital part of Sri Lankan rural life, embodying traditional knowledge and skills passed down through generations. The resulting Kithul treacle and jaggery are integral to traditional Sri Lankan cuisine and are also used in indigenous medicine. The tradition faces significant threats from modernization, deforestation, and a decline in the number of skilled practitioners, highlighting the urgent need for its safeguarding.",
+    "tags": [
+      "Kithul palm",
+      "sap tapping",
+      "traditional sweetener",
+      "Sri Lankan heritage",
+      "rural practice",
+      "indigenous technology",
+      "Kithul treacle",
+      "Kithul jaggery"
+    ],
+    "completion_status": "COMPLETE",
+    "shared_heritage": {
+      "is_shared": true,
+      "confidence_score": 0.8,
+      "related_elements": [
+        {
+          "country": "Various Asian countries (e.g., India, Indonesia, Thailand)",
+          "element_name": "Palm sugar production",
+          "relationship_reason": "The general practice of tapping various types of palm trees (such as coconut, date, or Palmyra palms) for sap to produce sweeteners like treacle and jaggery is a widespread traditional practice across many countries in South and Southeast Asia. While the specific Kithul palm and its associated cultural practices are unique to Sri Lanka, the underlying concept of palm sap harvesting for sweeteners is a shared heritage."
+        }
+      ]
+    },
+    "source_urls": [
+      "https://ich.unesco.org/en/RL/kithul-madeema-kithul-kapeema-an-ancient-indigenous-technology-for-tapping-kithul-in-sri-lanka-02318",
+      "https://ceylonwire.lk/sri-lanka-kithul-madeema-unesco-intangible-cultural-heritage-list/",
+      "https://rathuirapaper.com/unescos-list-of-intangible-cultural-sri-lanka-kithul-madeema-unescos-intangible-cultural-heritage-list/"
+    ],
+    "scraped_at": "2026-04-05T01:25:21.377467Z"
+  },
+  {
     "source_id": "ich-5a07be24",
     "element_name": "Cinavu (Abai)",
     "category": "Culinary Traditions",
