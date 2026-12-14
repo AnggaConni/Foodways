@@ -3264,6 +3264,57 @@
     "scraped_at": "2026-08-03T01:51:30.367629Z"
   },
   {
+    "source_id": "ich-a92bc73a",
+    "element_name": "Jesa (Ancestral Rites)",
+    "category": "Culinary Traditions",
+    "country": "South Korea",
+    "provinces": [],
+    "lat": 36.638392,
+    "lng": 127.6961188,
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jesa_spread.jpg",
+    "description": "## Description\nJesa is a traditional Korean ceremonial rite performed to commemorate and honor departed ancestors, expressing filial piety and gratitude, and seeking blessings for the family's well-being. It is performed with utmost sincerity as if the departed ancestor was still alive. There are several types, including Gijesa (held on the anniversary of an ancestor's death), Charye (held on major holidays like Lunar New Year's Day and Chuseok), Sije (seasonal rites), and Myoje (rites performed at gravesites). When Koreans refer to Jesa today, they are most commonly speaking of Gijesa.\n\n## Cultural Significance\nAncestor worship, or Jesa, is a fundamental aspect of Korean culture, deeply rooted in prehistoric shamanistic beliefs and later formalized by Confucian principles of filial piety (hyo). It emphasizes respect for ancestors, age, and seniority, thereby influencing family, work, and social life. The practice strengthens family unity as all family members gather to prepare and perform the rituals together. Traditional Korean belief holds that the spirits of the departed do not leave the earth for several generations and are still considered part of the family, capable of bringing good fortune to the living. Jesa also incorporates elements of Taoism in the specific arrangement of food on the altar. Even in modern times, Jesa remains one of the few traditional ceremonies faithfully observed by Koreans, often irrespective of their religious affiliation.\n\n## Tools, Materials & Ingredients\nRitual table (low table, makeshift altar)\n• Memorial tablet (shinwi or jibang - paper tablet with deceased's name) or portrait of the deceased\n• Incense\n• Incense holder\n• Sand bowl\n• Traditional liquor (cheongju)\n• Various food offerings (e.g., wine, taro soup, beef, fish, three different colored vegetables, fruits like jujubes, chestnuts, dried persimmons, pears, rice cakes, cooked rice, soup)\n• Chopsticks\n• Written prayer (chukmun)\n• Candles\n\n## Step-by-Step Process\n**Setting the Table (Jinseol)**: The ritual table is prepared, typically facing north where the memorial tablet or portrait of the deceased is placed. Food offerings are meticulously arranged in specific rows and positions, often adhering to traditional rules such as 'Hongdongbaekseo' (red fruits on the east, white fruits on the west) and 'Joryulisi' (jujubes, chestnuts, persimmons, and pears arranged from left to right). Rice, soup, and utensils are placed closest to the memorial tablet.\n• **Calling the Ancestors (Gangsin)**: The main officiant, known as the Jeju (typically the eldest male heir), kneels before the altar, lights incense, and places it in the incense holder. The Jeju's wife or next of kin pours traditional liquor (cheongju) into a cup, which the Jeju circles over the incense three times before pouring the liquor into a sand bowl in three separate parts. This act is performed to invite the ancestral spirits to the ceremony. All participants then bow twice.\n• **Greeting the Ancestors (Chamsin)**: All individuals in attendance collectively bow towards the altar as a formal greeting to the ancestral spirits.\n• **First Offering (Choheon)**: The Jeju kneels, and liquor is poured into a cup, which is then circled over the incense three times and placed next to the rice and soup bowls. This process is repeated for each ancestor being honored. The lids of the rice and soup bowls are opened. Participants then stand, bow twice, and return to their original positions.\n• **Reading the Prayer (Dokchuk)**: While all participants kneel, a ritual officiant (Chukgwan) reads a written prayer (chukmun) to the ancestors, expressing gratitude and wishes. After the prayer is read, participants bow twice.\n• **Second Offering (Aheon)**: The second offering of liquor is made, traditionally by the wife of the Jeju (the eldest daughter-in-law) or the next closest relative. They perform two bows (women traditionally perform four bows).\n• **Third Offering (Jongheon)**: The third and final offering of liquor is made by the next closest relative after the Aheonja. The cup is typically filled approximately 70%.\n• **Adding Liquor (Cheomjak)**: After the Jongheon, the Jeju kneels again, and additional liquor is poured into the partially filled cup, filling it completely.\n• **Placing Spoon and Chopsticks (Sapsijeongjeo / Yusik)**: A spoon is placed upright in the center of the rice bowl, with the inside facing east. Chopsticks are then placed on top of the rice. This action symbolizes encouraging the ancestors to partake of the food. Participants bow again.\n• **Closing the Door (Hapmun)**: Participants temporarily leave the room for a brief period, allowing the ancestors to enjoy the offerings undisturbed. They return after a short interval.\n• **Farewell to Spirits (Sasin)**: All participants bow twice to bid farewell to the ancestral spirits. The paper memorial tablet (jibang) and the written prayer (chukmun) are then burned.\n• **Sharing the Food (Eumbok)**: The food and liquor that were offered to the ancestors are then shared among the family members. This act symbolizes receiving blessings from the ancestors and is believed to strengthen family bonds.\n\n## Process Type\nRitual\n\n## AI Tags\nAncestral Rites\n• Korean Culture\n• Filial Piety\n• Confucianism\n• Shamanism\n• Family Rituals\n• Memorial Ceremony\n• Traditional Practice\n• South Korea\n\n## Shared Heritage Detection\nis_shared: True\nconfidence_score: 0.9\nrelated_elements: {'country': 'China', 'element_name': 'Ancestor Worship / Confucian Rites', 'relationship_reason': \"Jesa's origins are deeply influenced by Confucian principles and ancestor worship practices introduced from China. The ritual was formalized during the Joseon Dynasty, drawing heavily from Chinese philosopher Zhu Xi's 'Family Rituals.'\"}\n\n## Categories\nCulinary Traditions\n\n## Location\ncountry: South Korea\nlat: 36.638392\nlng: 127.6961188\n\n## Completion Status\nCOMPLETE",
+    "cultural_significance": "Ancestor worship, or Jesa, is a fundamental aspect of Korean culture, deeply rooted in prehistoric shamanistic beliefs and later formalized by Confucian principles of filial piety (hyo). It emphasizes respect for ancestors, age, and seniority, thereby influencing family, work, and social life. The practice strengthens family unity as all family members gather to prepare and perform the rituals together. Traditional Korean belief holds that the spirits of the departed do not leave the earth for several generations and are still considered part of the family, capable of bringing good fortune to the living. Jesa also incorporates elements of Taoism in the specific arrangement of food on the altar. Even in modern times, Jesa remains one of the few traditional ceremonies faithfully observed by Koreans, often irrespective of their religious affiliation.",
+    "tags": [
+      "Ancestral Rites",
+      "Korean Culture",
+      "Filial Piety",
+      "Confucianism",
+      "Shamanism",
+      "Family Rituals",
+      "Memorial Ceremony",
+      "Traditional Practice",
+      "South Korea"
+    ],
+    "completion_status": "COMPLETE",
+    "shared_heritage": {
+      "is_shared": true,
+      "confidence_score": 0.9,
+      "related_elements": [
+        {
+          "country": "China",
+          "element_name": "Ancestor Worship / Confucian Rites",
+          "relationship_reason": "Jesa's origins are deeply influenced by Confucian principles and ancestor worship practices introduced from China. The ritual was formalized during the Joseon Dynasty, drawing heavily from Chinese philosopher Zhu Xi's 'Family Rituals.'"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Jesa",
+      "https://grokipedia.org/wiki/Jesa",
+      "https://askakorean.blogspot.com/2010/09/how-to-hold-jesa.html",
+      "https://www.nfm.go.kr/english/folkstory/traditionalRitesAndRituals/view.do?idx=1003",
+      "https://thesoulofseoul.net/2023/04/30/how-to-perform-a-korean-jesa-ceremony-a-step-by-step-guide/",
+      "https://inkas.org/korean-culture/jesa/",
+      "https://www.britannica.com/place/South-Korea/Cultural-life",
+      "https://www.everybodywiki.com/Commemorating_the_Dead:_Korea%27s_%22Jesa%22_Tradition",
+      "https://www.koreatimes.co.kr/www/opinion/2023/01/696_343516.html",
+      "https://www.korea.net/NewsFocus/Culture/view?articleId=134543",
+      "https://www.koreafuneral.or.kr/info/info03_02.php",
+      "https://www.amc.seoul.kr/asan/healthinfo/management/managementDetail.do?managementId=106",
+      "https://en.everybodywiki.com/Commemorating_the_Dead:_Korea%27s_%22Jesa%22_Tradition"
+    ],
+    "scraped_at": "2026-07-23T01:49:51.414205Z"
+  },
+  {
     "source_id": "ich-0e093f24",
     "element_name": "Kimjang (Kimchi-making and storage in Jangdokdae/Onggi)",
     "category": "Culinary Traditions | Social Practices & Rituals",
