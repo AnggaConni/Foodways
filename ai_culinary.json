@@ -1097,6 +1097,66 @@
     "scraped_at": "2026-06-29T02:31:15.607104Z"
   },
   {
+    "source_id": "ich-58aabffd",
+    "element_name": "Filoxenia (Greek Hospitality)",
+    "category": "Social Practices & Rituals | Culinary Traditions",
+    "country": "Greece",
+    "provinces": [
+      "Thessaly"
+    ],
+    "lat": 38.9953683,
+    "lng": 21.9877132,
+    "thumbnail_url": "https://api.microlink.io/?url=https%3A//www.globalvolunteers.org/simply-greek-cultures-and-traditions-of-civilizations-birthplace/&screenshot=true&meta=false&embed=screenshot.url",
+    "description": "## Description\nFiloxenia (φιλοξενία) is the Greek word for hospitality, literally translating to 'love of strangers' or 'friend to a stranger'. It is a deeply ingrained cultural value and a fundamental aspect of Greek life, extending beyond mere politeness to a profound mindset. This tradition involves warmly welcoming guests, offering food, drink, and shelter, and making them feel at home, often without formal invitations. Greek homes are frequently open to visitors, and hosts are expected to be prepared for unexpected guests. The practice fosters genuine connections, long conversations, and shared meals, reflecting a strong emphasis on human interaction and community. Filoxenia is observed across Greece, particularly in smaller towns and island communities, where strangers may be greeted with waves, chats, or offerings from gardens.\n\n## Cultural Significance\nFiloxenia is more than a custom; it's a living value that shapes social behavior and expectations within Greek society. Its roots trace back to ancient Greece, where hospitality was considered a sacred duty, often associated with Zeus Xenios, the protector of guests. This tradition reinforces strong family bonds and communal joy, creating a warm, expressive, and deeply human cultural experience. It is a source of national pride and identity, celebrated in literature, art, and folklore. The value of filoxenia is so strong that declining offerings of food or drink can be considered impolite. It contributes to the unique rhythm of Greek life, where spending time together is a cultural priority, and social interaction reflects centuries of shared ideas and collaboration.\n\n## Tools, Materials & Ingredients\nWelcoming home environment\n• Food and drink (e.g., coffee, traditional dishes, local spirits like raki)\n• Time and willingness to engage in conversation\n• Respect and generosity towards guests\n\n## Step-by-Step Process\n**Openness to visitors:** Greek homes are often open, and formal invitations are not always necessary for friends, family, or even new acquaintances to visit.\n• **Immediate offerings:** Guests are typically invited to sit down immediately and offered food and drink, regardless of the time of day. This can include coffee, pastries, local delicacies, or a full meal.\n• **Generosity of the host:** Hosts are expected to have something available for unexpected visitors, demonstrating a spirit of abundance and willingness to share.\n• **Communal eating:** Food customs often center on communal eating, with dishes ordered for the table and shared among everyone, rather than individual portions.\n• **Long, unhurried meals and conversations:** Meals are typically long and relaxed, providing ample opportunity for conversation, connection, and strengthening social bonds.\n• **Gracious acceptance by guests:** Guests are generally expected to graciously accept food and drink offerings, as declining might be considered impolite.\n\n## Process Type\nSocial Interaction Protocol\n\n## AI Tags\nHospitality\n• Greek Culture\n• Social Practice\n• Ritual\n• Community\n• Mediterranean Tradition\n• Ancient Roots\n\n## Shared Heritage Detection\nis_shared: True\nconfidence_score: 0.9\nrelated_elements: {'country': 'Mediterranean Region', 'element_name': 'Hospitality traditions', 'relationship_reason': 'Filoxenia shares a common cultural value of welcoming strangers and guests, often rooted in ancient traditions and geographical proximity, with many other Mediterranean cultures.'}\n• {'country': 'Balkan Region', 'element_name': 'Hospitality customs', 'relationship_reason': 'Due to historical and cultural ties, there is a similar emphasis on generosity and welcoming guests in many Balkan countries.'}\n\n## Categories\nSocial Practices & Rituals\n• Culinary Traditions\n\n## Location\ncountry: Greece\nprovinces: Thessaly\nlat: 38.9953683\nlng: 21.9877132\n\n## Completion Status\nCOMPLETE",
+    "cultural_significance": "Filoxenia is more than a custom; it's a living value that shapes social behavior and expectations within Greek society. Its roots trace back to ancient Greece, where hospitality was considered a sacred duty, often associated with Zeus Xenios, the protector of guests. This tradition reinforces strong family bonds and communal joy, creating a warm, expressive, and deeply human cultural experience. It is a source of national pride and identity, celebrated in literature, art, and folklore. The value of filoxenia is so strong that declining offerings of food or drink can be considered impolite. It contributes to the unique rhythm of Greek life, where spending time together is a cultural priority, and social interaction reflects centuries of shared ideas and collaboration.",
+    "tags": [
+      "Hospitality",
+      "Greek Culture",
+      "Social Practice",
+      "Ritual",
+      "Community",
+      "Mediterranean Tradition",
+      "Ancient Roots"
+    ],
+    "completion_status": "COMPLETE",
+    "shared_heritage": {
+      "is_shared": true,
+      "confidence_score": 0.9,
+      "related_elements": [
+        {
+          "country": "Mediterranean Region",
+          "element_name": "Hospitality traditions",
+          "relationship_reason": "Filoxenia shares a common cultural value of welcoming strangers and guests, often rooted in ancient traditions and geographical proximity, with many other Mediterranean cultures."
+        },
+        {
+          "country": "Balkan Region",
+          "element_name": "Hospitality customs",
+          "relationship_reason": "Due to historical and cultural ties, there is a similar emphasis on generosity and welcoming guests in many Balkan countries."
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.globalvolunteers.org/simply-greek-cultures-and-traditions-of-civilizations-birthplace/",
+      "https://www.greektripplanner.com/greek-customs-traditions/",
+      "https://www.discovergreece.com/blog/greek-customs-traditions",
+      "https://traversejourneys.com/traditions-in-greece/",
+      "https://medium.com/@suatdinc/all-about-greeces-culture-and-traditions-3151b7596b42",
+      "https://www.greece-is.com/philoxenia-whats-in-a-word/",
+      "https://www.kalivianihotel.gr/blog/filoxenia-the-heartbeat-of-greek-hospitality/",
+      "https://worldwidegreeks.com/forum/threads/what-is-philoxenia.105/",
+      "https://greekreporter.com/2023/07/07/philoxenia-ancient-roots-greek-hospitality/",
+      "https://avaxdevelopment.com/filoxenia-the-greek-value-that-will-welcome-you-home/",
+      "https://greektownchicago.org/the-greek-value-of-filoxenia/",
+      "https://secretgreekescape.com/philoxenia-friend-to-the-stranger/",
+      "https://www.greeka.com/culture/",
+      "https://www.greekpod101.com/blog/2021/04/23/a-brief-overview-of-greek-culture/",
+      "https://www.greekcourses.com/blog/what-makes-greek-culture-unique",
+      "https://www.eftopia.com/blog/filoxenia-hospitality",
+      "https://www.getgreece.com/facts/facts-about-greek-hospitality"
+    ],
+    "scraped_at": "2026-08-25T00:39:55.275270Z"
+  },
+  {
     "source_id": "ich-a309a1b4",
     "element_name": "Melekouni of Rhodes",
     "category": "Culinary Traditions",
